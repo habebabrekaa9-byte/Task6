@@ -1,0 +1,404 @@
+:root{
+    --body-font:"Days One", sans-serif;
+    --heading-font:"Chakra Petch", sans-serif;
+    --main-color:#0b0e13;
+    --main-color-rgb:11,14,19;
+    --second-color:#cbfe1c;
+    --second-color-rgb:203,254,28;
+    --third-color:#0b0e13;
+   --gray-color: #1e2939;
+   --second-gray-color: #364153;
+    --gray-color-rgb:115,116,120;
+    --white-color:#ffffff;
+    --black-color:#1a1a1a;
+    --contact-color:#0e1420;
+    --height: 8.75rem; /* ارتفاع الصور */
+  --gap: 1rem;
+  --speed: 18s; /* سرعة الدوران */
+
+}
+.navbar{
+    background-color:var(--main-color) ; 
+}
+.navbar a.navbar-brand h3{
+  color:var(--second-color) ;
+}
+#navbarSupportedContent a.active{
+    color:var(--second-color) ;
+}
+#navbarSupportedContent a.nav-link,
+#navbarSupportedContent .d-flex i{
+    color: var(--white-color);
+}
+#navbarSupportedContent a.nav-link:hover,
+#navbarSupportedContent .d-flex i:hover{
+    color:var(--second-color) ;
+    cursor: pointer;
+}
+.navbar a.navbar-brand h3 i{
+color:var(--second-color) ;
+}
+#navbarSupportedContent .d-flex button,
+.card-1 .bg-yellow{
+ border: 0.2rem solid var(--second-color) ;
+ background-color:var(--second-color) ;
+ font-weight: bold;
+    cursor: pointer;
+    margin: 20px;
+    height: 55px;
+    text-align:center;
+    border: none;
+    background-size: 300% 100%;
+    transition: all .4s ease-in-out;
+}
+#navbarSupportedContent .d-flex button:hover,
+.card-1 .bg-yellow:hover{
+    background-color:var(--second-color) ;
+   background-position: 100% 0;
+   background-image: linear-gradient(to right, var(--second-color),  #cbcbca,var(--second-color),#cbcbca);
+    transition: all .4s ease-in-out;
+}
+.card-1 .text-yellow{
+     border: 0.2rem solid var(--main-color) ;
+ background-color:var(--main-color) ;
+ font-weight: bold;
+    cursor: pointer;
+    margin: 20px;
+    height: 55px;
+    text-align:center;
+    border: none;
+    background-size: 300% 100%;
+    transition: all .4s ease-in-out;
+}
+.card-1 .text-yellow:hover{
+  background-color:var(--second-color) ;
+   background-position: 100% 0;
+   background-image: linear-gradient(to right, var(--second-color),  #cbcbca,var(--second-color),#cbcbca);
+    transition: all .4s ease-in-out;
+    color: #1e2939;
+}
+.card-2 img{
+  width: 40rem;
+  height: 25rem;
+  border: 0.3rem solid;
+  border-image: linear-gradient(45deg, var(--second-color), #24e21e) 1;
+  border-radius: 25%;
+  -webkit-border-radius: 25%;
+  -moz-border-radius: 25%;
+  -ms-border-radius: 25%;
+  -o-border-radius: 25%;
+}
+.card-1 h1 span{
+    font-family: var(--heading-font);
+}
+.card-1 p,
+.card-1 .btns button{
+    font-family: var( --body-font);
+}
+.card-1 .text-yellow,
+.card-2 i{
+    color:var(--second-color) ;
+}
+.card-1 .bg-yellow{
+    background-color:var(--second-color) ;
+}
+.card-2 .card-span-2{
+    background-color: var(--third-color);
+    position: absolute;
+    bottom: -3rem;
+left: -1rem;
+}
+.our-last-games h2,
+.WHAT-WE-DO h2,
+.team-member h2,
+.CONTACT-US h2,
+.Game-Arean-Footer h3{
+    color:var(--second-color) ;
+    font-family: var( --body-font);
+    text-transform: uppercase;
+    position: relative;
+}
+.WHAT-WE-DO p span{
+      color:var(--second-color) ;
+    font-family: var(--heading-font);
+    text-transform: uppercase;
+}
+
+.WHAT-WE-DO .game-card .d-flex {
+   background-color: #1a1a1a;
+   color: white;
+   text-align: center;
+   position: relative;
+   transition:all 0.3s ease-in-out;
+}
+
+/* المثلث العلوي */
+.WHAT-WE-DO .game-card .d-flex::before {
+    content: "";
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  border-top: 2.5rem solid #c6ff00;
+  border-right: 2.5rem solid transparent;
+  opacity: 0;
+}
+
+/* المثلث السفلي */
+.WHAT-WE-DO .game-card .d-flex::after {
+    content: "";
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+  border-bottom: 2.5rem solid #c6ff00;
+  border-left: 2.5rem solid transparent;
+  opacity: 0;
+}
+
+/* ظهورهم عند الـ hover */
+.WHAT-WE-DO .game-card .d-flex:hover::before,
+.WHAT-WE-DO .game-card .d-flex:hover::after {
+ opacity: 1;
+}
+.WHAT-WE-DO .game-card .d-flex{
+    border: 0.1rem solid #1a1a1a ;
+}
+.WHAT-WE-DO .game-card .d-flex:hover{
+ border: 0.1rem solid #cbfe1c;
+}
+.WHAT-WE-DO .game-card .d-flex:hover .p-2{
+     background-color: #c6ff00;
+     color: #1a1a1a;
+}
+
+
+.WHAT-WE-DO p,
+.team-member p .h1{
+    font-family: var( --body-font);
+}
+.our-last-games h2::before{
+    content: "";
+    position: absolute;
+    bottom: 0.5rem;
+    left: -50%;
+    transform: translateX(-50%);
+    width: 5rem;
+    height: 0.1rem;
+    background: linear-gradient(to left, var(--second-color), var(--third-color));
+}
+.our-last-games h2::after{
+    content: "";
+    position: absolute;
+    bottom: 0.4rem;
+    right: -90%;
+    transform: translatey(-50%);
+    width: 5rem;
+    height: 0.1rem;
+    
+    background: linear-gradient(to right, var(--second-color), var(--third-color));
+}
+ #carouselExampleIndicators img{
+    width: 22rem;
+    height: 20rem;
+    border-radius: 3rem;
+}
+ #carouselExampleIndicators .carousel-indicators [data-bs-target]{
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+}
+.WHAT-WE-DO h2::before{
+    content: "";
+    position: absolute;
+    bottom: 0.5rem;
+    left: -50%;
+    transform: translateX(-50%);
+    width: 5rem;
+    height: 0.1rem;
+    background: linear-gradient(to left, var(--second-color), var(--third-color));
+}
+.WHAT-WE-DO h2::after{
+    content: "";
+    position: absolute;
+    bottom: 0.4rem;
+    right: -90%;
+    transform: translatey(-50%);
+    width: 5rem;
+    height: 0.1rem;
+    background: linear-gradient(to right, var(--second-color), var(--third-color));
+}
+.WHAT-WE-DO img{
+   border: 0.3rem solid var(--second-color) ;
+}
+.WHAT-WE-DO .game-card .p-2{
+ background-color: var(--gray-color);
+ color:var(--second-color) ;
+ border: 0.3rem solid var(--gray-color);
+ border-radius: 1rem;
+ margin-bottom: 0.5rem;
+ margin-top: 0.5rem;
+}
+ .line{
+  width: 80%;
+  height:0.1rem ;
+  margin: auto;
+  background: linear-gradient(to right, var(--third-color), var(--second-color), var(--third-color));
+  
+}
+
+.team-member h2::before{
+    content: "";
+    position: absolute;
+    bottom: 0.5rem;
+    left: -55%;
+    transform: translateX(-50%);
+    width: 5rem;
+    height: 0.1rem;
+    background: linear-gradient(to left, var(--second-color), var(--third-color));
+}
+.team-member h2::after{
+    content: "";
+    position: absolute;
+    bottom: 0.4rem;
+    right: -100%;
+    transform: translatey(-50%);
+    width: 5rem;
+    height: 0.1rem;
+    background: linear-gradient(to right, var(--second-color), var(--third-color));
+}
+.team-member span.text,
+form .hour{
+  color:var(--second-color) ;
+}
+.team-member span.vertical-text{
+  right:2rem;
+  bottom: 0.5rem;
+   writing-mode: vertical-rl;
+}
+.CONTACT-US{
+    background-color: var(--contact-color);
+}
+.CONTACT-US h2::before{
+    content: "";
+    position: absolute;
+    bottom: 0.5rem;
+    left: -55%;
+    transform: translateX(-50%);
+    width: 5rem;
+    height: 0.1rem;
+    background: linear-gradient(to left, var(--second-color), var(--third-color));
+}
+.CONTACT-US h2::after{
+    content: "";
+    position: absolute;
+    bottom: 0.4rem;
+    right: -100%;
+    transform: translatey(-50%);
+    width: 5rem;
+    height: 0.1rem;
+    background: linear-gradient(to right, var(--second-color), var(--third-color));
+}
+.CONTACT-US img{
+     width: 3.5rem;
+  height: 3.5rem;
+  background-color:var(--second-color) ;
+  color:var(--second-color) ;
+}
+.CONTACT-US .p-3{
+    border: 0.1rem solid var(--gray-color);
+    border-radius: 1rem;
+ background-color:var(--gray-color) ;
+}
+.svg-img{
+    background-image: linear-gradient(to right, var(--second-color),rgb(13, 174, 13) );
+    border-radius: 1rem;
+    border: 0.1rem solid;
+}
+svg{
+       width: 3.5rem;
+  height: 3.5rem;
+  background-color:var(--gray-color) ;
+  fill: var(--second-color);
+}
+.form input,
+.form select,
+.form textarea
+{
+    background-color: var(--second-gray-color);
+     border: 0.1rem solid var(--second-gray-color) ;
+    border-radius: 1rem;
+}
+form .bg-form{
+    background-color:var(--gray-color) ;
+    border: 0.1rem solid var(--gray-color) ;
+    border-radius: 1rem;
+}
+.form input:focus,
+.form select:focus,
+.form textarea:focus,
+.form button:focus{
+     border: 0.2rem solid var(--second-color) ;
+    border-radius: 1rem;
+    background-color: var(--second-gray-color);
+     box-shadow: none !important;
+}
+.form button{
+     background-color: var(--second-color);
+     border: 0.1rem solid var(--second-color) ;
+    border-radius: 1rem;
+}
+.form input::placeholder,
+.form textarea::placeholder {
+  color: rgb(187, 185, 185);
+}
+.Game-Arean-Footer h3 i{
+  color: var(--second-color);
+}
+.Game-Arean-Footer i,
+.Game-Arean-Footer .p{
+  color: rgb(139, 138, 138);
+}
+.Game-Arean-Footer i:hover,
+.Game-Arean-Footer .p:hover{
+  color: var(--second-color);
+  cursor: pointer;
+}
+
+
+.what-do-logo{
+    border-radius: 25%;
+    background: radial-gradient(circle,#c6ff00 ,#060700 40%);
+    margin-top: 3rem;
+}
+
+
+/* الصور */
+.what-do-logo img{
+   border: 0.1rem solid var(--gray-color) ;
+  border-radius: 1rem;
+  width: 6rem;
+  height: 6rem;
+  transition: transform .25s ease;
+}
+
+/* الاتجاه الأول: لليسار */
+.scroll-left {
+  animation: scroll-left var(--speed) linear infinite;
+}
+
+/* الاتجاه الثاني: لليمين */
+.scroll-right {
+  animation: scroll-right var(--speed) linear infinite;
+}
+
+/* التحريك */
+@keyframes scroll-left{
+  0%   { transform: translateX(0); -webkit-transform: translateX(0); -moz-transform: translateX(0); -ms-transform: translateX(0); -o-transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes scroll-right{
+  0%   { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+
+
